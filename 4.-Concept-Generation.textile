@@ -6,9 +6,9 @@
 <!--StartFragment-->
 No. | User Perspective (What the user expects) | Designer Perspective (What the system must do)
 -- | -- | --
-1 | The machine should start stacking when I turn it on | Design a control circuit and start command interface for system activation
-2 | The machine should detect when an object arrives | Integrate sensors to detect object presence at pickup location
-3 | The machine should pick the object automatically | Design a gripping mechanism to securely hold objects
+1 | The machine should start stacking when I turn it on     | Design a control circuit and start command interface for system activation
+2 | The machine should detect when an object arrives        | Integrate sensors to detect object presence at pickup location
+3 | The machine should pick the object automatically        | Design a gripping mechanism to securely hold objects
 4 | The machine should lift the object without dropping it | Provide actuator-driven lifting mechanism with adequate torque
 5 | The machine should move the object to the stacking area | Implement controlled motion using servo motors or actuators
 6 | The machine should place the object properly in the stack | Design precise positioning and placement control
